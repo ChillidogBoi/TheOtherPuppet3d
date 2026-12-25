@@ -1,2 +1,2 @@
 # TheOtherPuppet3d
-A fangame of The Other Puppet (which is a Deltarun au)
+A fan-game of The Other Puppet (which is a Deltarune AU)
